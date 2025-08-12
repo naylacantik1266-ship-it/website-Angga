@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #0e0000;
+    color: #333;
+}
+
+header {
+    background-color: #6fc8ff;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #0095ff;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+/* Bagian foto & teks samping */
+.profil-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.profil {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 3px solid #0149ff;
+}
+
+.profil-text {
+    flex: 1;
+}
+
+a {
+    color: #069bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
